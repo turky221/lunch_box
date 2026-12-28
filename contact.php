@@ -37,7 +37,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 ?>
 
 <?php
-require_once __DIR__ . './navbar/init.php';
+require_once __DIR__ . '/navbar/init.php';
 $active = 'contact';
 ?>
 <!DOCTYPE html>
@@ -80,7 +80,7 @@ $active = 'contact';
       <a href="signup.php">Sign Up</a>
     <?php endif; ?>
   </nav> -->
-<?php include __DIR__ . './navbar/navbar.php'; ?>
+<?php include __DIR__ . '/navbar/navbar.php'; ?>
   <main>
     <h1>Contact Us</h1>
     <p class="muted">We’d love to hear from you. Please send your message below.</p>
