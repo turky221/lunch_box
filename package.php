@@ -208,7 +208,7 @@ if (!empty($_SESSION['package_error'])) {
       <div class="row-actions">
         <a class="btn" href="index.php">Home</a>
         <a class="btn" href="menu.php">Daily Menu</a>
-        <a class="btn" href="packages.php">Packages</a>
+        <a class="btn" href="package.php">Packages</a>
       </div>
     </div>
 
