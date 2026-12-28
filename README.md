@@ -1,59 +1,91 @@
-# Lunch Box - Setup Guide
+# Lunch Box – Online Food Ordering and Subscription System
 
-Welcome to the Lunch Box project! Follow these steps to set up and run the application.
+**Lunch Box** is a web-based food ordering and subscription management application developed using PHP, MySQL, HTML, and CSS. It allows users to explore food menus, view nutrition information, register and log in, submit comments, and interact with different food subscription packages.
+
+## Technologies Used
+
+- **Frontend:** HTML, CSS
+- **Backend:** PHP
+- **Database:** MySQL
+- **Development Environment:** XAMPP
 
 ## Prerequisites
 
-- [XAMPP](https://www.apachefriends.org/index.html) installed
-- PHP >= 7.x
-- MySQL
+Before running the project, make sure you have:
 
-## 1. Clone the Repository
+- XAMPP installed
+- PHP 7.4 or later
+- MySQL database server
+- A web browser
+
+## Installation and Setup
+
+### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/turky221/lunch_box.git
 ```
-Or download and extract the project files to `C:/xampp/htdocs/lunch_box`.
 
-## 2. Start XAMPP
+Or download the repository and extract it into:
 
-- Open XAMPP Control Panel.
-- Start **Apache** and **MySQL**.
+```text
+C:/xampp/htdocs/lunch_box
+```
 
-## 3. Configure the Database
+### 2. Start XAMPP
+
+1. Open the XAMPP Control Panel.
+2. Start **Apache**.
+3. Start **MySQL**.
+
+### 3. Configure the Database
 
 1. Open [phpMyAdmin](http://localhost/phpmyadmin).
-2. Create a new database (e.g., `lunch_box`).
-3. Import the SQL file:
-    - Click on the database.
-    - Go to **Import** tab.
-    - Select the provided `.sql` file (usually in the project folder).
-    - Click **Go**.
+2. Create a MySQL database named `lunch_box`.
+3. Configure the database connection using your local `db.php` file.
+4. Add the required database tables according to your project's database structure.
 
-## 4. Configure Database Connection Maruf
+**Note:** The database export file is not included in this repository. You need to configure the database tables separately before using database-dependent features.
 
-- Edit the database configuration file (e.g., `config.php`).
-- Set your database name, username, and password:
-  ```php
-  $db = mysqli_connect('localhost', 'root', '', 'lunch_box');
-  ```
+### 4. Configure Database Connection
 
-## 5. Run the Application
+Update your local database configuration with your own credentials.
 
-- Open your browser.
-- Go to [http://localhost/lunch_box](http://localhost/lunch_box).
+Example:
 
-## 6. Login/Register
+```php
+$conn = new mysqli(
+    'localhost',
+    'root',
+    '',
+    'lunch_box'
+);
+```
 
-- Use the registration page to create a new user account.
-- Login with your credentials.
+Keep your actual database credentials private. Do not upload your local `db.php` file to a public repository.
+
+### 5. Run the Application
+
+Open your browser and visit:
+
+```text
+http://localhost/lunch_box/
+```
+
+### 6. Login and Registration
+
+- Visit the registration page to create a new account.
+- Log in using your registered credentials.
+- Explore the available food menus and subscription features.
 
 ## Troubleshooting
 
-- Ensure Apache and MySQL are running.
-- Check file permissions.
-- Verify database credentials.
+- Make sure Apache and MySQL are running.
+- Verify the database name and connection credentials.
+- Check that the project folder is inside the XAMPP `htdocs` directory.
+- Ensure the required database tables exist.
+- Check PHP error messages if any page fails to load.
 
 ---
 
-**You're ready to use Lunch Box!**
+**Lunch Box – Making food ordering and subscription management easier.**
