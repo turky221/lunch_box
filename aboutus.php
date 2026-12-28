@@ -2,7 +2,7 @@
 session_start();
 ?>
 <?php
-require_once __DIR__ . './navbar/init.php';
+require_once __DIR__ . '/navbar/init.php';
 $active = 'about';
 ?>
 <!DOCTYPE html>
@@ -104,7 +104,7 @@ $active = 'about';
       <a href="signup.php">Sign Up</a>
     <?php endif; ?>
   </nav> -->
-<?php include __DIR__ . './navbar/navbar.php'; ?>
+<?php include __DIR__ . '/navbar/navbar.php'; ?>
 
   <header>
     <h1>About Lunch Box</h1>
