@@ -93,7 +93,8 @@ function closeModal() {
     <span class="close-btn" onclick="closeModal()">&times;</span>
     <h3>Subscribe to <span id="selectedPackageName"></span> Package</h3>
     <form method="POST">
-      <input type="hidden" name="package_name" id="modalPackageName" />
+  <input type="hidden" name="form_type" value="subscription">
+  <input type="hidden" name="package_name" id="modalPackageName" />
       <label for="user_name">Full Name</label>
       <input type="text" name="user_name" required>
       <label for="email">Email</label>
