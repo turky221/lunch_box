@@ -1,6 +1,5 @@
 <?php
 session_start();
-require_once __DIR__ . '/db.php'; // uses $pdo or $conn; we'll not query DB here, but keep for consistency
 
 // Redirect if not logged in
 if (empty($_SESSION['user_id'])) {
@@ -128,7 +127,7 @@ if (!empty($eaten)) {
 ?>
 
 <?php
-require_once __DIR__ . './navbar/init.php';
+require_once __DIR__ . '/navbar/init.php';
 $active = 'suggestion';
 ?>
 <!DOCTYPE html>
@@ -172,7 +171,7 @@ $active = 'suggestion';
       <a href="signup.php">Sign Up</a>
     <?php endif; ?>
   </nav> -->
-<?php include __DIR__ . './navbar/navbar.php'; ?>
+<?php include __DIR__ . '/navbar/navbar.php'; ?>
   <div class="wrap">
     <h2>Smart Food Suggestions (Based on Your Daily Target)</h2>
     <p class="pill">User type: <strong><?= htmlspecialchars($userType) ?></strong></p>
