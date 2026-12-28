@@ -69,7 +69,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 }
 ?>
 <?php
-require_once __DIR__ . './navbar/init.php';
+require_once __DIR__ . '/navbar/init.php';
 $active = 'home';
 ?>
 <!DOCTYPE html>
@@ -123,7 +123,7 @@ $active = 'home';
 </head>
 <body>
 
-<?php include __DIR__ . './navbar/navbar.php'; ?>
+<?php include __DIR__ . '/navbar/navbar.php'; ?>
 
   <header>
     <h1>Lunch Box – Nutritional Needs in Bangladesh</h1>
