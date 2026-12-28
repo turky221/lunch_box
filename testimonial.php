@@ -1,16 +1,16 @@
 <?php
-$host = "localhost";
-$db = "lunch_box";
-$user = "root";
-$pass = "";
+$result = null;
 
-$conn = new mysqli($host, $user, $pass, $db);
-if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
+$dbConfig = __DIR__ . '/db.php';
+
+if (file_exists($dbConfig)) {
+    require_once $dbConfig;
+
+    if (isset($conn) && $conn instanceof mysqli) {
+        $sql = "SELECT name, comment FROM comment ORDER BY created_at DESC LIMIT 3";
+        $result = $conn->query($sql);
+    }
 }
-
-$sql = "SELECT name, comment FROM comment ORDER BY created_at DESC LIMIT 3";
-$result = $conn->query($sql);
 ?>
 
 <section style="background-color: #f9f9f9; padding: 40px 20px; text-align: center;">
@@ -38,4 +38,3 @@ $result = $conn->query($sql);
   </div>
 </section>
 
-<?php $conn->close(); ?>
